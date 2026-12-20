@@ -80,18 +80,71 @@ footer a{color:var(--bronze);text-decoration:none}
 .ssa-foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #e4cbaa;margin-top:18px;padding-top:11px;font-size:13px;color:#665246}
 @media(max-width:760px){.ssa-foot-grid{grid-template-columns:1fr;gap:18px}.ssa-footer p{max-width:none}.ssa-foot-bottom{flex-direction:column;align-items:flex-start;gap:4px}}
 @media(max-width:420px){.ssa-foot-links a{white-space:normal}}
+</style><style id="ssa-unified-fix">
+/* Unified header on all pages */
+.ssa-header{background:#fffaf2!important;border-bottom:1px solid #e4cbaa!important;padding:12px 0!important;position:relative;z-index:50;font-family:Georgia,'Times New Roman',serif}
+.ssa-head-wrap{width:min(1180px,calc(100% - 40px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.ssa-brand{display:flex;align-items:center;gap:11px;text-decoration:none!important;color:#432d20!important}
+.ssa-mark{display:grid;place-items:center;background:#80512e;color:#fff4df;border:1px solid #b58c5c;border-radius:8px;padding:9px 10px;font:bold 19px Georgia,serif;line-height:1}
+.ssa-brand-copy strong{display:block;color:#432d20;font-size:16px;letter-spacing:1px;line-height:1.3}
+.ssa-brand-copy small{display:block;color:#665246;font-size:10px;letter-spacing:2.6px}
+.ssa-nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.ssa-nav a{color:#432d20!important;text-decoration:none!important;font-size:15.5px;font-weight:600;white-space:nowrap}
+.ssa-nav a:hover{color:#80512e!important;text-decoration:underline!important;text-underline-offset:4px}
+.ssa-menu-btn{display:none;background:#80512e;color:#fff4df;border:1px solid #b58c5c;border-radius:8px;padding:8px 14px;font:700 15px Georgia,serif;cursor:pointer}
+@media(max-width:900px){
+ .ssa-menu-btn{display:block}
+ .ssa-nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:0;padding:8px 0 4px}
+ .ssa-nav.open{display:flex}
+ .ssa-nav a{padding:10px 2px;width:100%;border-top:1px solid #efdfc4}
+ .ssa-head-wrap{width:calc(100% - 32px)}
+}
+/* Balanced grids / cards */
+.grid{align-items:stretch}
+.card{display:flex;flex-direction:column;height:100%}
+.card .card-link{margin-top:auto;padding-top:14px}
+@media(min-width:901px){.ssa-services-grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(min-width:641px) and (max-width:900px){.ssa-services-grid{grid-template-columns:repeat(2,1fr)!important}.ssa-services-grid .card:last-child{grid-column:1/-1;max-width:calc(50% - 9px);justify-self:center;width:100%}}
+/* Fees table balanced + mobile cards */
+table.fees{table-layout:fixed;width:100%}
+table.fees th:nth-child(1),table.fees td:nth-child(1){width:30%}
+table.fees th:nth-child(2),table.fees td:nth-child(2){width:20%}
+table.fees th:nth-child(3),table.fees td:nth-child(3){width:50%}
+@media(max-width:640px){
+ table.fees,table.fees tbody,table.fees tr,table.fees td{display:block;width:100%!important}
+ table.fees tr:first-child{display:none}
+ table.fees tr{border-bottom:1px solid #e4cbaa;padding:10px 0}
+ table.fees td{border-bottom:none!important;padding:4px 14px!important}
+ table.fees td.price{font-size:18px}
+}
+/* FAQ equal-height accordion cards */
+.ssa-faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
+.ssa-faq-grid details{height:100%;margin:0!important}
+@media(max-width:760px){.ssa-faq-grid{grid-template-columns:1fr}}
+/* Enquiry form (contact) */
+.ssa-enquiry{display:grid;gap:14px;background:#fff9ef;border:1px solid #e4cbaa;border-radius:16px;padding:26px;box-shadow:0 6px 20px rgba(82,54,29,.07);margin-top:26px;text-align:left}
+.ssa-enquiry h3{margin:0;color:#432d20}
+.ssa-enquiry label{display:grid;gap:5px;font-size:14.5px;font-weight:700;color:#432d20}
+.ssa-enquiry input,.ssa-enquiry select,.ssa-enquiry textarea{width:100%;min-height:46px;padding:10px;border:1px solid #cbb18f;border-radius:7px;background:#fff;color:#432d20;font:inherit;font-size:16px;box-sizing:border-box}
+.ssa-enquiry textarea{min-height:100px;resize:vertical}
+.ssa-enquiry .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.ssa-enquiry .row2{grid-template-columns:1fr}}
+.ssa-enquiry button{min-height:48px;padding:10px 18px;border:0;border-radius:9px;background:#80512e;color:#fff;font:700 16px Georgia,serif;cursor:pointer}
+.ssa-enquiry .status{min-height:1.4em;margin:0;color:#665246}
+.ssa-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden}
+/* Appointment hero band */
+.ssa-appt-hero{background:linear-gradient(160deg,#fff0d8,#fff9ef);border:1px solid #e4cbaa;border-radius:16px;padding:clamp(22px,5vw,36px);margin-bottom:20px}
+.ssa-appt-hero h1{color:#432d20}
+@media(max-width:640px){.form .row2{grid-template-columns:1fr!important}}
 </style></head><body>
-<header><div class="wrap head">
-<a class="brand" href="/"><img src="/logo-160.webp" alt="Singh and Singh Associates logo"/><span><strong>SINGH &amp; SINGH ASSOCIATES</strong><small>ACCOUNTING · GST · INCOME TAX</small></span></a>
-<nav><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/fees.html">Fees</a><a href="/appointment.html">Appointment</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav>
-</div></header>
+<header class="ssa-header"><div class="ssa-head-wrap"><a class="ssa-brand" href="/"><span class="ssa-mark">S&amp;S</span><span class="ssa-brand-copy"><strong>SINGH &amp; SINGH ASSOCIATES</strong><small>ACCOUNTING · GST · INCOME TAX</small></span></a><button class="ssa-menu-btn" type="button" aria-expanded="false" aria-controls="ssa-nav" aria-label="Open menu">☰ Menu</button><nav class="ssa-nav" id="ssa-nav"><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/fees.html">Fees</a><a href="/appointment.html">Appointment</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav></div></header>
 <div class="hero"><div class="wrap">
 <p class="eyebrow">Income Tax · Ratsar, Ballia</p>
 <h1>ITR Filing in Ballia</h1>
 <p class="lead">Salaried, pension and small business income tax returns — prepared carefully, explained clearly, and filed on time.</p>
 <a class="btn" href="https://wa.me/919717877520?text=Namaste%2C%20I%20need%20ITR%20filing%20assistance">WhatsApp Us</a>
 <a class="btn outline" href="tel:+919717877520">Call +91 97178 77520</a>
-<div class="stats"><div class="stat"><b>₹500</b><span>Salaried ITR</span></div><div class="stat"><b>₹1,000</b><span>Business ITR</span></div><div class="stat"><b>15+ Years</b><span>Experience</span></div><div class="stat"><b>Ballia</b><span>Local support</span></div></div>
+<div class="stats"><div class="stat"><b>₹500</b><span>Salaried ITR</span></div><div class="stat"><b>₹1,000</b><span>Business ITR</span></div><div class="stat"><b>14+ Years</b><span>Experience</span></div><div class="stat"><b>Ballia</b><span>Local support</span></div></div>
 </div></div>
 
 <section><div class="wrap">
@@ -123,5 +176,5 @@ footer a{color:var(--bronze);text-decoration:none}
 <a class="btn" href="https://wa.me/919717877520?text=Namaste%2C%20I%20need%20ITR%20filing%20assistance">Start on WhatsApp</a>
 <a class="btn outline" href="/appointment.html">Request an Appointment</a>
 </div></section>
-<footer class="ssa-footer"><div class="ssa-foot-wrap"><div class="ssa-foot-grid"><div><div class="ssa-foot-logo"><span class="ssa-foot-mark">S&amp;S</span><span><strong>SINGH &amp; SINGH</strong><small>ASSOCIATES</small></span></div><p>Accounting, taxation and business support with clarity and personal commitment.</p></div><div><h3>Contact</h3><p>H. No. 269, Village Ratsar,<br/>Ballia, Uttar Pradesh 277123</p><p><a href="tel:+919717877520">+91 97178 77520</a><br/><a href="mailto:madhumani.singh12@gmail.com">madhumani.singh12@gmail.com</a></p></div><div><h3>Quick Links</h3><div class="ssa-foot-links"><a href="about.html">About</a><a href="services.html">Services</a><a href="fees.html">Fees</a><a href="faq.html">FAQs</a><a href="contact.html">Contact</a><a href="appointment.html">Appointment</a><a href="gst-registration-ballia.html">GST Registration</a><a href="gst-return-filing-ballia.html">GST Return Filing</a><a href="itr-filing-ballia.html">ITR Filing</a></div></div></div><div class="ssa-foot-bottom"><span>© 2026 Singh &amp; Singh Associates. All rights reserved.</span><span>Website Developed By: MADHUMANI SINGH</span></div></div></footer>
-</body></html>
+<footer class="ssa-footer"><div class="ssa-foot-wrap"><div class="ssa-foot-grid"><div><div class="ssa-foot-logo"><span class="ssa-foot-mark">S&amp;S</span><span><strong>SINGH &amp; SINGH</strong><small>ASSOCIATES</small></span></div><p>Accounting, taxation and business support with clarity and personal commitment.</p></div><div><h3>Contact</h3><p>H. No. 269, Village Ratsar,<br/>Ballia, Uttar Pradesh 277123</p><p><a href="tel:+919717877520">+91 97178 77520</a><br/><a href="mailto:madhumani.singh12@gmail.com">madhumani.singh12@gmail.com</a></p></div><div><h3>Quick Links</h3><div class="ssa-foot-links"><a href="about.html">About</a><a href="services.html">Services</a><a href="fees.html">Fees</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="appointment.html">Appointment</a><a href="gst-registration-ballia.html">GST Registration</a><a href="gst-return-filing-ballia.html">GST Return Filing</a><a href="itr-filing-ballia.html">ITR Filing</a></div></div></div><div class="ssa-foot-bottom"><span>© 2026 Singh &amp; Singh Associates. All rights reserved.</span><span>Website Developed By: MADHUMANI SINGH</span></div></div></footer>
+<script id="ssa-menu-js">(()=>{const b=document.querySelector('.ssa-menu-btn'),n=document.getElementById('ssa-nav');if(!b||!n)return;b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');b.setAttribute('aria-label',open?'Close menu':'Open menu')})})();</script></body></html>
