@@ -138,8 +138,67 @@ table.fees th:nth-child(3),table.fees td:nth-child(3){width:50%}
 .ssa-appt-hero{background:linear-gradient(160deg,#fff0d8,#fff9ef);border:1px solid #e4cbaa;border-radius:16px;padding:clamp(22px,5vw,36px);margin-bottom:20px}
 .ssa-appt-hero h1{color:#432d20}
 @media(max-width:640px){.form .row2{grid-template-columns:1fr!important}}
+</style><style id="ssa-header-unified-v2">
+/* Unified header v2 (20 Dec 2026): home-page header is the master on every page.
+   Final block + !important so legacy per-page rules cannot shift alignment. */
+html{scrollbar-gutter:stable}
+header.ssa-header,header.ssa-header *{box-sizing:border-box!important;font-family:Georgia,'Times New Roman',serif!important}
+header.ssa-header{font-size:17px!important;line-height:1.7!important;position:sticky!important;top:0!important;z-index:1000!important;height:auto!important;min-height:86px!important;margin:0!important;padding:12px 0!important;background:#fffaf2!important;border-bottom:1px solid #e4cbaa!important;box-shadow:0 4px 18px rgba(99,54,21,.14)!important}
+header.ssa-header .ssa-head-wrap{width:min(1360px,calc(100% - 32px))!important;margin:0 auto!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:18px!important;flex-wrap:wrap!important}
+header.ssa-header .ssa-brand{display:flex!important;align-items:center!important;gap:22px!important;margin-right:auto!important;flex-shrink:0!important;text-decoration:none!important;color:#432d20!important}
+header.ssa-header .ssa-mark{display:grid!important;place-items:center!important;background:#80512e!important;color:#fff4df!important;border:1px solid #b58c5c!important;border-radius:8px!important;padding:9px 10px!important;font-size:19px!important;font-weight:700!important;line-height:1!important}
+header.ssa-header .ssa-brand-copy{display:block!important;border-left:1px solid #a67d4d!important;padding:0!important;margin:0!important}
+header.ssa-header .ssa-brand-copy strong{display:block!important;color:#432d20!important;font-size:clamp(16px,1.45vw,26px)!important;font-weight:700!important;letter-spacing:.2px!important;line-height:1.3!important;text-align:left!important;white-space:nowrap!important}
+header.ssa-header .ssa-brand-copy small{display:block!important;color:#432d20!important;font-size:9px!important;font-weight:400!important;letter-spacing:1.6px!important;line-height:1.7!important;text-align:center!important;white-space:nowrap!important}
+header.ssa-header .ssa-nav{position:static!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:clamp(10px,1.15vw,22px)!important;flex-wrap:nowrap!important;margin:0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+header.ssa-header .ssa-nav a{position:relative!important;display:block!important;color:#432d20!important;text-decoration:none!important;font-size:15.5px!important;font-weight:600!important;line-height:1.7!important;padding:0!important;margin:0!important;white-space:nowrap!important}
+header.ssa-header .ssa-nav a:hover{color:#80512e!important;text-decoration:underline!important;text-underline-offset:4px!important}
+header.ssa-header .ssa-nav a[aria-current="page"]:after{content:''!important;position:absolute!important;bottom:-7px!important;left:0!important;right:0!important;height:3px!important;background:#88552b!important}
+header.ssa-header .ssa-menu-btn{display:none!important;background:#80512e!important;color:#fff4df!important;border:1px solid #b58c5c!important;border-radius:8px!important;padding:8px 14px!important;margin:0!important;font-size:15px!important;font-weight:700!important;line-height:1.2!important;min-height:38px!important;white-space:nowrap!important;flex-shrink:0!important;cursor:pointer!important}
+header.ssa-header #lang{display:none!important}
+header.ssa-header .language-pill{font-size:17px!important;line-height:1.7!important;display:flex!important;align-items:center!important;flex-shrink:0!important;padding:4px!important;margin:0 0 0 12px!important;background:#fff0d6!important;border:1px solid #e4cba6!important;border-radius:40px!important;box-shadow:0 4px 12px rgba(103,64,29,.15)!important}
+header.ssa-header .language-pill button{border:0!important;background:transparent!important;color:#442b1b!important;padding:5px 16px!important;margin:0!important;border-radius:28px!important;line-height:1.3!important;min-height:32px!important;font-size:16px!important;font-weight:400!important;cursor:pointer!important}
+header.ssa-header .language-pill button[aria-pressed="true"]{background:linear-gradient(#674020,#412617)!important;color:#fff8e9!important;box-shadow:0 2px 5px rgba(60,35,12,.25)!important}
+@media(min-width:1025px) and (max-width:1400px){
+ header.ssa-header{min-height:78px!important}
+ header.ssa-header .ssa-brand{gap:4px!important}
+ header.ssa-header .ssa-brand-copy strong{font-size:15px!important}
+ header.ssa-header .ssa-brand-copy small{font-size:8px!important}
+ header.ssa-header .ssa-nav{gap:8px!important}
+ header.ssa-header .language-pill{margin-left:0!important}
+ header.ssa-header .language-pill button{padding:5px 9px!important;font-size:14px!important}
+}
+@media(min-width:901px) and (max-width:1024px){
+ header.ssa-header{min-height:78px!important}
+ header.ssa-header .ssa-brand{gap:10px!important}
+ header.ssa-header .ssa-brand-copy strong{font-size:19px!important}
+ header.ssa-header .ssa-brand-copy small{font-size:8px!important}
+ header.ssa-header .ssa-nav{gap:14px!important}
+ header.ssa-header .language-pill{margin-left:0!important}
+ header.ssa-header .language-pill button{padding:5px 12px!important;font-size:14px!important}
+}
+@media(max-width:900px){
+ header.ssa-header{min-height:64px!important}
+ header.ssa-header .ssa-head-wrap{width:calc(100% - 24px)!important}
+ header.ssa-header .ssa-brand{gap:10px!important}
+ header.ssa-header .ssa-brand-copy strong{font-size:19px!important}
+ header.ssa-header .ssa-brand-copy small{font-size:8px!important}
+ header.ssa-header .ssa-menu-btn{display:block!important}
+ header.ssa-header .ssa-nav{display:none!important;width:100%!important;flex-direction:column!important;align-items:flex-start!important;gap:0!important;padding:8px 0 4px!important}
+ header.ssa-header .ssa-nav.open{display:flex!important}
+ header.ssa-header .ssa-nav a{padding:10px 2px!important;width:100%!important;border-top:1px solid #efdfc4!important}
+ header.ssa-header .ssa-nav a[aria-current="page"]:after{display:none!important}
+ header.ssa-header .language-pill{align-self:flex-start!important;margin:12px 8px 0!important}
+ header.ssa-header .language-pill button{padding:5px 12px!important;font-size:14px!important}
+}
+@media(max-width:600px){
+ header.ssa-header .ssa-brand{gap:5px!important}
+ header.ssa-header .ssa-brand-copy strong{font-size:14px!important}
+ header.ssa-header .ssa-brand-copy small{font-size:6px!important;letter-spacing:.6px!important}
+ header.ssa-header .ssa-menu-btn{font-size:13px!important;min-height:40px!important}
+}
 </style></head><body>
-<header class="ssa-header"><div class="ssa-head-wrap"><a class="ssa-brand" href="/"><span class="ssa-mark">S&amp;S</span><span class="ssa-brand-copy"><strong>SINGH &amp; SINGH ASSOCIATES</strong><small>ACCOUNTING · GST · INCOME TAX</small></span></a><button class="ssa-menu-btn" type="button" aria-expanded="false" aria-controls="ssa-nav" aria-label="Open menu">☰ Menu</button><nav class="ssa-nav" id="ssa-nav"><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/fees.html">Fees</a><a href="/appointment.html">Appointment</a><a href="/faq.html">FAQ</a><a href="/contact.html">Contact</a></nav></div></header>
+<header class="ssa-header"><div class="ssa-head-wrap"><a class="ssa-brand" href="/"><span class="ssa-mark" aria-hidden="true">S&amp;S</span><span class="ssa-brand-copy"><strong data-en="SINGH &amp; SINGH ASSOCIATES" data-hi="सिंह एंड सिंह एसोसिएट्स">SINGH &amp; SINGH ASSOCIATES</strong><small data-en="ACCOUNTING · GST · INCOME TAX" data-hi="अकाउंटिंग · जीएसटी · आयकर">ACCOUNTING · GST · INCOME TAX</small></span></a><button aria-controls="nav" aria-expanded="false" aria-label="Open menu" class="ssa-menu-btn" id="menu" type="button"><span data-en="☰ Menu" data-hi="☰ मेन्यू">☰ Menu</span></button><nav class="ssa-nav" id="nav"><a data-en="Home" data-hi="होम" href="/">Home</a><a data-en="About" data-hi="परिचय" href="/about.html">About</a><a data-en="Services" data-hi="सेवाएँ" href="/services.html">Services</a><a data-en="Fees" data-hi="शुल्क" href="/fees.html">Fees</a><a data-en="Appointment" data-hi="अपॉइंटमेंट" href="/appointment.html">Appointment</a><a data-en="FAQ" data-hi="सवाल-जवाब" href="/faq.html">FAQ</a><a data-en="Contact" data-hi="संपर्क" href="/contact.html">Contact</a><button class="lang" id="lang" type="button" hidden>हिंदी / English</button><div class="language-pill" role="group" aria-label="Website language"><button type="button" id="language-en" lang="en" aria-pressed="true">EN</button><button type="button" id="language-hi" lang="hi" aria-pressed="false">हिंदी</button></div></nav></div></header>
 <div class="hero"><div class="wrap">
 <p class="eyebrow">Privacy</p>
 <h1>Privacy Notice</h1><p class="sub">Last updated: 20 December 2026</p>
@@ -178,4 +237,10 @@ table.fees th:nth-child(3),table.fees td:nth-child(3){width:50%}
     }
   });
 </script>
-</body></html>
+<script id="ssa-header-unified-js">(()=>{var menu=document.getElementById('menu'),nav=document.getElementById('nav');if(!menu||!nav)return;
+if(!window.__ssaHomeLang){menu.addEventListener('click',function(){var open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close menu':'Open menu')});
+nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')})});
+var en=document.getElementById('language-en'),hi=document.getElementById('language-hi');
+function setLang(l){document.querySelectorAll('header.ssa-header [data-en]').forEach(function(el){el.innerHTML=el.getAttribute('data-'+l)});
+en.setAttribute('aria-pressed',String(l==='en'));hi.setAttribute('aria-pressed',String(l==='hi'))}
+en.addEventListener('click',function(){setLang('en')});hi.addEventListener('click',function(){setLang('hi')});}})();</script></body></html>
