@@ -82,8 +82,10 @@ footer a{color:var(--bronze);text-decoration:none}
 @media(max-width:420px){.ssa-foot-links a{white-space:normal}}
 </style><style id="ssa-unified-fix">
 /* Unified header on all pages */
-.ssa-header{background:#fffaf2!important;border-bottom:1px solid #e4cbaa!important;padding:12px 0!important;position:relative;z-index:50;font-family:Georgia,'Times New Roman',serif}
-.ssa-head-wrap{width:min(1180px,calc(100% - 40px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.ssa-header{background:#fffaf2!important;border-bottom:1px solid #e4cbaa!important;padding:12px 0!important;position:sticky;top:0;z-index:1000;box-shadow:0 4px 18px rgba(99,54,21,.14);font-family:Georgia,'Times New Roman',serif}
+.ssa-head-wrap{width:min(1360px,calc(100% - 32px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.ssa-header .ssa-brand{margin-right:auto}
+.ssa-header .reference-brand-copy{padding-left:0}
 .ssa-brand{display:flex;align-items:center;gap:11px;text-decoration:none!important;color:#432d20!important}
 .ssa-mark{display:grid;place-items:center;background:#80512e;color:#fff4df;border:1px solid #b58c5c;border-radius:8px;padding:9px 10px;font:bold 19px Georgia,serif;line-height:1}
 .ssa-brand-copy strong{display:block;color:#432d20;font-size:16px;letter-spacing:1px;line-height:1.3}
@@ -97,7 +99,7 @@ footer a{color:var(--bronze);text-decoration:none}
  .ssa-nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:0;padding:8px 0 4px}
  .ssa-nav.open{display:flex}
  .ssa-nav a{padding:10px 2px;width:100%;border-top:1px solid #efdfc4}
- .ssa-head-wrap{width:calc(100% - 32px)}
+ .ssa-head-wrap{width:calc(100% - 24px)}
 }
 /* Balanced grids / cards */
 .grid{align-items:stretch}
