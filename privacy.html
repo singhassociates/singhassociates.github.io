@@ -164,4 +164,16 @@ table.fees th:nth-child(3),table.fees td:nth-child(3){width:50%}
 <a class="btn outline" href="/appointment.html">Request an Appointment</a>
 </div></section>
 <footer class="ssa-footer"><div class="ssa-foot-wrap"><div class="ssa-foot-grid"><div><div class="ssa-foot-logo"><span class="ssa-foot-mark">S&amp;S</span><span><strong>SINGH &amp; SINGH</strong><small>ASSOCIATES</small></span></div><p>Accounting, taxation and business support with clarity and personal commitment.</p></div><div><h3>Contact</h3><p>H. No. 269, Village Ratsar,<br/>Ballia, Uttar Pradesh 277123</p><p><a href="tel:+919717877520">+91 97178 77520</a><br/><a href="mailto:madhumani.singh12@gmail.com">madhumani.singh12@gmail.com</a></p></div><div><h3>Quick Links</h3><div class="ssa-foot-links"><a href="about.html">About</a><a href="services.html">Services</a><a href="fees.html">Fees</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="appointment.html">Appointment</a><a href="gst-registration-ballia.html">GST Registration</a><a href="gst-return-filing-ballia.html">GST Return Filing</a><a href="itr-filing-ballia.html">ITR Filing</a></div></div></div><div class="ssa-foot-bottom"><span>© 2026 Singh &amp; Singh Associates. All rights reserved.</span><span>Website Developed By: MADHUMANI SINGH</span></div></div></footer>
-<script id="ssa-menu-js">(()=>{const b=document.querySelector('.ssa-menu-btn'),n=document.getElementById('ssa-nav');if(!b||!n)return;b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');b.setAttribute('aria-label',open?'Close menu':'Open menu')})})();</script></body></html>
+<script id="ssa-menu-js">(()=>{const b=document.querySelector('.ssa-menu-btn'),n=document.getElementById('ssa-nav');if(!b||!n)return;b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');b.setAttribute('aria-label',open?'Close menu':'Open menu')})})();</script><script>
+  // Track contact button clicks without sending contact details.
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href]');
+    if (!link || typeof window.gtag !== 'function') return;
+    if (link.protocol === 'tel:') {
+      window.gtag('event', 'phone_click');
+    } else if (link.hostname === 'wa.me') {
+      window.gtag('event', 'whatsapp_click');
+    }
+  });
+</script>
+</body></html>
