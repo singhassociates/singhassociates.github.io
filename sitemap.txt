@@ -1,5 +1,10 @@
 https://singhassociates.github.io/
+https://singhassociates.github.io/about.html
+https://singhassociates.github.io/services.html
+https://singhassociates.github.io/fees.html
 https://singhassociates.github.io/appointment.html
+https://singhassociates.github.io/faq.html
+https://singhassociates.github.io/contact.html
 https://singhassociates.github.io/gst-registration-ballia.html
 https://singhassociates.github.io/gst-return-filing-ballia.html
 https://singhassociates.github.io/itr-filing-ballia.html
