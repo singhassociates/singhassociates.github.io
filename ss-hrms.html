@@ -245,7 +245,77 @@ body{font-family:'Inter',system-ui,sans-serif} h1,h2,h3,h4,.logo-text b{font-fam
 .form-card input,.form-card select,.form-card textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;margin:6px 0 14px;background:#fff}
 .form-card label{font-weight:700;color:var(--navy);font-size:14px}
 .map-frame{width:100%;height:320px;border:0;border-radius:16px}
-.reveal{} @media(max-width:900px){.header-cta{display:inline-block!important;padding:8px 14px;font-size:13px;white-space:nowrap}
+.reveal{}
+
+/* ===== Bhari-bharkam modern layer ===== */
+:root{--violet:#6d28d9;--pink:#db2777;--orange:#ea580c;--green:#059669;--blue:#2563eb}
+body{background:linear-gradient(180deg,#eef4fb 0,#fdf7ec 55%,#eef7f5 100%)}
+header{background:rgba(255,255,255,.92);box-shadow:0 6px 24px rgba(11,42,74,.10)}
+.logo-img{box-shadow:0 8px 20px rgba(14,124,134,.35)}
+nav a{padding:6px 2px}
+.btn{padding:15px 30px;font-size:16px;box-shadow:0 12px 26px rgba(0,0,0,.20)}
+.btn-gold{background:linear-gradient(135deg,#f6c453,#e8b33d 45%,#d97706);color:#231600}
+.btn-primary{background:linear-gradient(135deg,#7c3aed,#2563eb 55%,#0e7c86)}
+.hero{background:linear-gradient(120deg,#050f2e 0%,#1e1b4b 34%,#0b2a4a 58%,#0e7c86 92%,#059669 115%);background-size:240% 240%;animation:heroFlow 16s ease-in-out infinite alternate;padding:96px 0 88px}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 30% 40%,#000 30%,transparent 78%)}
+.hero h1{font-size:clamp(36px,5.6vw,62px);letter-spacing:-.5px;text-shadow:0 4px 30px rgba(0,0,0,.35)}
+.hero p{font-size:19.5px}
+.crumbs{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);padding:6px 16px;border-radius:999px}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px;position:relative;z-index:2}
+.hero-stat{background:linear-gradient(150deg,rgba(255,255,255,.16),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.30);border-radius:18px;padding:20px 16px;text-align:center;transition:transform .25s,background .25s}
+.hero-stat:hover{transform:translateY(-5px);background:rgba(255,255,255,.20)}
+.hero-stat b{display:block;font-size:31px;line-height:1.1;color:#fff}
+.hero-stat b em{font-style:normal;color:#ffd97a}
+.hero-stat span{font-size:13.5px;color:#d7e6f2}
+.ticker{background:linear-gradient(90deg,#1e1b4b,#0b2a4a,#064e4a);padding:15px 0}
+section{padding:84px 0;position:relative}
+section:nth-of-type(even){background:linear-gradient(160deg,rgba(124,58,237,.07),rgba(14,124,134,.07) 55%,rgba(232,179,61,.10))}
+.sec-head .kicker{display:inline-block;background:linear-gradient(90deg,#7c3aed,#0e7c86);color:#fff;padding:7px 18px;border-radius:999px;letter-spacing:1.6px;box-shadow:0 8px 20px rgba(124,58,237,.30)}
+.sec-head h2{font-size:clamp(29px,4vw,44px);letter-spacing:-.4px}
+.grid{gap:26px}
+.card{border:none;border-radius:22px;padding:36px 32px;box-shadow:0 16px 38px rgba(11,42,74,.13);position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,#7c3aed,#2563eb,#0e7c86)}
+.card:nth-child(3n+2)::before{background:linear-gradient(90deg,#db2777,#ea580c,#e8b33d)}
+.card:nth-child(3n)::before{background:linear-gradient(90deg,#059669,#0e7c86,#2563eb)}
+.card:hover{transform:translateY(-9px);box-shadow:0 28px 54px rgba(11,42,74,.22)}
+.card .icon{display:flex;align-items:center;justify-content:center;width:68px;height:68px;border-radius:19px;font-size:33px;color:#fff;background:linear-gradient(140deg,#7c3aed,#2563eb);box-shadow:0 14px 28px rgba(124,58,237,.38);animation:iconFloat 4.6s ease-in-out infinite}
+.card:nth-child(3n+2) .icon{background:linear-gradient(140deg,#db2777,#ea580c);box-shadow:0 14px 28px rgba(219,39,119,.36)}
+.card:nth-child(3n) .icon{background:linear-gradient(140deg,#059669,#0e7c86);box-shadow:0 14px 28px rgba(5,150,105,.36)}
+@keyframes iconFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.card h3{font-size:21.5px;margin-bottom:10px}
+.card p{font-size:15.8px;color:#475f74}
+.link-cards{grid-template-columns:1fr 1fr}.link-cards .card{height:100%;color:#fff;background:linear-gradient(145deg,#312e81,#1d4ed8 60%,#0e7c86)}
+.link-cards a:nth-child(2) .card{background:linear-gradient(145deg,#831843,#db2777 55%,#ea580c)}
+.link-cards a:nth-child(3) .card{background:linear-gradient(145deg,#064e3b,#059669 55%,#0e7c86)}
+.link-cards a:nth-child(4) .card{background:linear-gradient(145deg,#78350f,#d97706 55%,#e8b33d)}
+.link-cards .card h3{color:#fff;font-size:23px}
+.link-cards .card p{color:rgba(255,255,255,.88)}
+.link-cards .card .icon{background:rgba(255,255,255,.20);box-shadow:none}
+.link-cards .link-arrow{color:#ffe9a8;font-size:16px}
+.shot{border-radius:22px;border:6px solid #fff;box-shadow:0 30px 64px rgba(11,42,74,.30)}
+.cta-band{background:linear-gradient(120deg,#1e1b4b,#7c3aed 42%,#0e7c86 85%);background-size:220% 220%;animation:heroFlow 14s ease-in-out infinite alternate;border-radius:26px;padding:52px 44px;box-shadow:0 28px 58px rgba(76,29,149,.38);position:relative;overflow:hidden}
+.cta-band::after{content:"SS";position:absolute;right:6px;bottom:-46px;font-size:170px;font-weight:800;color:rgba(255,255,255,.08);line-height:1}
+.cta-band h2{color:#fff;font-size:clamp(26px,3.6vw,38px);margin-bottom:12px;position:relative;z-index:2}
+.cta-band p{color:#e6e9ff;font-size:17px;position:relative;z-index:2}
+.fees-table{width:100%;border-collapse:collapse;font-size:16.5px}
+.fees-table td{padding:17px 22px;border-bottom:1px solid var(--line)}
+.fees-table tr:nth-child(even){background:linear-gradient(90deg,#f3efff,#eef7f5)}
+.fees-table td:last-child{text-align:right;font-weight:800;color:#6d28d9;font-size:18px;white-space:nowrap}
+footer{background:linear-gradient(160deg,#050f2e,#1e1b4b 55%,#0b2a4a);border-top:5px solid #e8b33d}
+.form-card input,.form-card select,.form-card textarea{border:2px solid #dbe6f2;border-radius:14px;padding:15px 16px}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:none;border-color:#7c3aed;box-shadow:0 0 0 4px rgba(124,58,237,.15)}
+@media(max-width:900px){
+ .hero{padding:62px 0 66px}
+ .hero-stats{grid-template-columns:1fr 1fr;gap:12px;margin-top:36px}
+ .hero-stat b{font-size:25px}
+ section{padding:58px 0}
+ .card{padding:30px 24px}
+ .cta-band{padding:38px 26px}
+ .link-cards{grid-template-columns:1fr}
+ .btn{padding:14px 24px}
+}
+@media(prefers-reduced-motion:reduce){.card .icon{animation:none}}
+ @media(max-width:900px){.header-cta{display:inline-block!important;padding:8px 14px;font-size:13px;white-space:nowrap}
 .logo-text span{display:none} .logo-text b{font-size:14px} .header-in{gap:8px} .logo-img{width:38px;height:38px}}
 </style>
 </head>
@@ -263,7 +333,14 @@ body{font-family:'Inter',system-ui,sans-serif} h1,h2,h3,h4,.logo-text b{font-fam
 <p>HR software built from real multi-location attendance and payroll work. Enquiry open &mdash; talk to us on WhatsApp.</p>
 <div class="hero-cta"><a class="btn btn-gold" href="https://wa.me/919717877520?text=I%20am%20interested%20in%20SS%20HRMS.%20Please%20share%20details.">Enquire on WhatsApp</a>
 <a class="btn btn-outline" href="https://wa.me/919717877520">Chat on WhatsApp</a></div>
-</div></div></div>
+<div class="hero-stats">
+<div class="hero-stat"><b>10<em> Days</em></b><span>SS Inventory free trial</span></div>
+<div class="hero-stat"><b>Since<em> 2022</em></b><span>Established 1 January 2022</span></div>
+<div class="hero-stat"><b>2<em> Offices</em></b><span>Ballia &amp; Delhi</span></div>
+<div class="hero-stat"><b>100<em>%</em></b><span>Online, across India</span></div>
+</div>
+</div></div>
+<div class="ticker"><div class="ticker-track"><span><b>GST</b> Registration &amp; Returns</span><span><b>ITR</b> from &#8377;500</span><span><b>SS Inventory</b> 10-day free trial</span><span><b>SS HRMS</b> Attendance to salary slip</span><span><b>Websites &amp; Apps</b> for your business</span><span><b>Payroll</b> &amp; Export Documentation</span><span><b>GST</b> Registration &amp; Returns</span><span><b>ITR</b> from &#8377;500</span><span><b>SS Inventory</b> 10-day free trial</span><span><b>SS HRMS</b> Attendance to salary slip</span><span><b>Websites &amp; Apps</b> for your business</span><span><b>Payroll</b> &amp; Export Documentation</span></div></div>
 <section class=""><div class="wrap"><div class="sec-head"><span class="kicker">SS HRMS</span><h2>Attendance, leave and payroll in one place</h2></div><div class="grid"><div class="card reveal"><div class="icon">&#128197;</div><h3>Daily Attendance</h3><p>Device, mobile and GPS punch with location-wise rules.</p></div><div class="card reveal"><div class="icon">&#127958;</div><h3>Leave Management</h3><p>Leave application, balance and approval without paper.</p></div><div class="card reveal"><div class="icon">&#128181;</div><h3>Payroll</h3><p>Salary, overtime, deductions and salary slips calculated monthly.</p></div><div class="card reveal"><div class="icon">&#128241;</div><h3>Employee Mobile App</h3><p>Employees punch, apply leave and see salary slips from their phone.</p></div><div class="card reveal"><div class="icon">&#128101;</div><h3>Employee Records</h3><p>Employee details and documents kept safely in one place.</p></div><div class="card reveal"><div class="icon">&#128202;</div><h3>Reports</h3><p>Attendance, payroll and pending-approval reports for management.</p></div></div></div></section><section class=""><div class="wrap"><div class="sec-head"><span class="kicker">Plans</span><h2>SS HRMS plans</h2></div><div class="grid"><div class="card reveal"><div class="icon">&#11088;</div><h3>Basic &mdash; &#8377;199/employee/year</h3><p>Attendance, leave and employee records. GST extra.</p></div><div class="card reveal"><div class="icon">&#128142;</div><h3>Premium &mdash; &#8377;349/employee/year</h3><p>Attendance, leave, payroll and salary slips. GST extra.</p></div><div class="card reveal"><div class="icon">&#127970;</div><h3>Enterprise &mdash; &#8377;549/employee/year</h3><p>Multi-location, employee app, reports and priority support. GST extra.</p></div></div><p style="margin-top:18px">Final price depends on employee count and locations &mdash; you get a clear quote on enquiry, no hidden charges.</p></div></section>
 <section style="padding-top:0"><div class="wrap"><div class="cta-band">
 <h2>Talk to Singh &amp; Singh Associates</h2>
