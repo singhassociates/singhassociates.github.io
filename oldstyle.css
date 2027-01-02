@@ -17,7 +17,7 @@ nav a.on{border-bottom-color:var(--bronze)}
 .btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(145deg,#96683c,#713b20);color:#fff8e9;border:1px solid #713b20;border-radius:14px;padding:13px 24px;font-family:Georgia,serif;font-weight:700;font-size:16px;box-shadow:0 6px 16px rgba(113,59,32,.28)}
 .btn:hover{filter:brightness(1.07)}
 .btn.ghost{background:rgba(255,249,239,.85);color:var(--ink);border:1px solid var(--line);box-shadow:none}
-.btn.small{padding:9px 18px;font-size:14.5px;border-radius:11px}
+.btn.small{padding:9px 18px;font-size:14.5px;border-radius:11px;white-space:nowrap;flex:none}
 .menuBtn{display:none;margin-left:auto;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 14px;font-family:Georgia,serif;font-weight:700;color:var(--ink)}
 /* hero — purana wala */
 .hero{padding:64px 0 54px;overflow:hidden}
