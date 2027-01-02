@@ -351,6 +351,63 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 @media(prefers-reduced-motion:reduce){.hero,.cta-band,.ticker-track,.card .icon{animation:none!important}}
  @media(max-width:900px){.header-cta{display:inline-block!important;padding:8px 14px;font-size:13px;white-space:nowrap}
 .logo-text span{display:none} .logo-text b{font-size:14px} .header-in{gap:8px} .logo-img{width:38px;height:38px}}
+
+/* ===== Slab 2: bhare hue page ===== */
+.header-cta{padding:9px 18px!important;font-size:14px!important;box-shadow:none!important}
+.wa-float svg{display:block}
+.icon svg{width:27px;height:27px}
+.card .icon{color:#fff}.work-grid{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.work-grid{grid-template-columns:1fr}}
+.link-cards .card .icon,.card .icon{flex:none}
+section{padding:64px 0}
+.hero{padding:72px 0 64px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;position:relative;z-index:2}
+.hero-grid h1{margin-top:14px}
+.hero-panel{background:linear-gradient(155deg,rgba(255,255,255,.17),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.32);border-radius:22px;padding:26px 26px 20px;box-shadow:0 24px 50px rgba(0,0,0,.30);backdrop-filter:blur(6px)}
+.hero-panel h3{color:#ffd97a;font-size:15px;letter-spacing:1.6px;text-transform:uppercase;margin:0 0 14px}
+.hp-row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.16);font-size:15.5px}
+.hp-row:last-of-type{border-bottom:none}
+.hp-row b{color:#fff;white-space:nowrap}
+.hp-row span{color:#d7e6f2}
+.hp-note{margin:14px 0 4px;font-size:13.5px;color:#bcd6ea}
+.hp-bar{display:flex;align-items:flex-end;gap:7px;height:64px;margin:16px 0 6px}
+.hp-bar i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,#ffd97a,#f59e0b)}
+.hp-bar i:nth-child(2){background:linear-gradient(180deg,#5eead4,#0e7c86)}
+.hp-bar i:nth-child(4){background:linear-gradient(180deg,#c4b5fd,#7c3aed)}
+.hp-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.hp-tags span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 12px;font-size:13px;color:#eaf4fb}
+.why-grid{grid-template-columns:repeat(4,1fr)}
+.card ul.ticks{list-style:none;margin:12px 0 4px;padding:0}
+.card ul.ticks li{padding:5px 0 5px 24px;position:relative;color:var(--muted);font-size:14.5px}
+.card ul.ticks li::before{content:"✓";position:absolute;left:0;color:#059669;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 22px;box-shadow:0 10px 26px rgba(11,42,74,.07)}
+.step b.num{display:inline-flex;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#7c3aed,#0e7c86);color:#fff;align-items:center;justify-content:center;font-size:18px;margin-bottom:14px}
+.step h3{margin:0 0 8px}.step p{color:var(--muted);margin:0;font-size:15px}
+.doc-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.doc-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 10px 26px rgba(11,42,74,.07)}
+.doc-card h3{margin-top:0}
+table.cmp{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 26px rgba(11,42,74,.08)}
+table.cmp th,table.cmp td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);font-size:15px}
+table.cmp th{background:#0b2a4a;color:#fff}
+table.cmp tr:last-child td{border-bottom:none}
+table.cmp td.yes{color:#059669;font-weight:800}
+.mock{background:linear-gradient(160deg,#0b2a4a,#123a63);border-radius:22px;padding:24px;color:#eaf4fb;box-shadow:0 24px 50px rgba(11,42,74,.35)}
+.mock h3{color:#fff;margin:0 0 4px}.mock .sub{color:#a9c6de;font-size:13.5px;margin:0 0 18px}
+.mock-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.mock-kpi{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:14px;text-align:center}
+.mock-kpi b{display:block;font-size:24px;color:#ffd97a}.mock-kpi span{font-size:12.5px;color:#cfe2ef}
+.mock-row{display:flex;justify-content:space-between;padding:10px 2px;border-bottom:1px solid rgba(255,255,255,.14);font-size:14.5px}
+.mock-row:last-child{border-bottom:none}
+.pill{display:inline-block;border-radius:999px;padding:2px 11px;font-size:12.5px;font-weight:700}
+.pill.g{background:#064e3b;color:#6ee7b7}.pill.y{background:#713f12;color:#fcd34d}.pill.b{background:#1e3a5f;color:#93c5fd}
+.work-card{display:block;text-decoration:none;color:inherit}
+.work-thumb{height:120px;border-radius:14px;margin-bottom:18px;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:21px;letter-spacing:.4px;text-align:center;padding:0 14px}
+.shot-note{max-width:980px;margin:16px auto 0;text-align:center;color:var(--muted);font-size:14.5px}
+.map-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.map-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 10px 26px rgba(11,42,74,.07)}
+.map-card iframe{width:100%;height:280px;border:0;border-radius:12px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:30px}.why-grid,.steps{grid-template-columns:1fr 1fr}.doc-grid,.map-grid{grid-template-columns:1fr}section{padding:48px 0}.hero{padding:52px 0 48px}}
+@media(max-width:560px){.why-grid,.steps{grid-template-columns:1fr}.mock-kpis{grid-template-columns:1fr 1fr 1fr}.hp-row{font-size:14.5px}}
 </style>
 <style>.foot-grid{grid-template-columns:1.7fr 1fr 1fr 1.15fr 1.35fr}@media(max-width:900px){.foot-grid{grid-template-columns:1fr 1fr}}</style></head>
 <body>
@@ -365,20 +422,31 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <main id="main">
 <div class="hero"><div class="orb o1" aria-hidden="true"></div><div class="orb o2" aria-hidden="true"></div><div class="wrap">
 <div class="crumbs"><a href="index.html">Home</a> &rsaquo; SS HRMS Software</div>
-<h1>SS HRMS &mdash; <span class="hl">attendance to salary slip</span></h1>
+<div class="hero-grid"><div><h1>SS HRMS &mdash; <span class="hl">attendance to salary slip</span></h1>
 <p>HR software built from real multi-location attendance and payroll work. Enquiry open &mdash; talk to us on WhatsApp.</p>
 <div class="hero-cta"><a class="btn btn-gold" href="https://wa.me/919717877520?text=I%20am%20interested%20in%20SS%20HRMS.%20Please%20share%20details.">Enquire on WhatsApp</a>
 <a class="btn btn-outline" href="https://wa.me/919717877520">Chat on WhatsApp</a></div>
-<div class="hero-stats">
-<div class="hero-stat"><b>10<em> Days</em></b><span>SS Inventory free trial</span></div>
-<div class="hero-stat"><b>Since<em> 2022</em></b><span>Established 1 January 2022</span></div>
-<div class="hero-stat"><b>2<em> Offices</em></b><span>Ballia &amp; Delhi</span></div>
-<div class="hero-stat"><b>100<em>%</em></b><span>Online, across India</span></div>
-</div>
-</div></div>
+</div><div class="hero-panel"><h3>Attendance to salary slip</h3><div class="hp-row"><span>Device, mobile &amp; GPS punch</span><b>location-wise</b></div><div class="hp-row"><span>Leave apply &amp; approval</span><b>no paper</b></div><div class="hp-row"><span>Payroll &amp; salary slips</span><b>every month</b></div><div class="hp-row"><span>Plans</span><b>from ₹199/employee/year</b></div><p class="hp-note">Built from real multi-location attendance and payroll work. GST extra on plans.</p></div></div><div class="hero-stats"><div class="hero-stat"><b>Device<em> + Mobile</em></b><span>Attendance punch</span></div><div class="hero-stat"><b>Leave<em> + Payroll</em></b><span>In one system</span></div><div class="hero-stat"><b>₹199<em> onwards</em></b><span>Per employee / year</span></div><div class="hero-stat"><b>100<em>%</em></b><span>Online, across India</span></div></div></div></div>
 <div class="ticker"><div class="ticker-track"><span><b>GST</b> Registration &amp; Returns</span><span><b>ITR</b> from &#8377;500</span><span><b>SS Inventory</b> 10-day free trial</span><span><b>SS HRMS</b> Attendance to salary slip</span><span><b>Websites &amp; Apps</b> for your business</span><span><b>Payroll</b> &amp; Export Documentation</span><span><b>GST</b> Registration &amp; Returns</span><span><b>ITR</b> from &#8377;500</span><span><b>SS Inventory</b> 10-day free trial</span><span><b>SS HRMS</b> Attendance to salary slip</span><span><b>Websites &amp; Apps</b> for your business</span><span><b>Payroll</b> &amp; Export Documentation</span></div></div>
-<section class=""><div class="wrap"><div class="sec-head"><span class="kicker">SS HRMS</span><h2>Attendance, leave and payroll in one place</h2></div><div class="grid"><div class="card reveal"><div class="icon" aria-hidden="true">&#128197;</div><h3>Daily Attendance</h3><p>Device, mobile and GPS punch with location-wise rules.</p></div><div class="card reveal"><div class="icon" aria-hidden="true">&#127958;</div><h3>Leave Management</h3><p>Leave application, balance and approval without paper.</p></div><div class="card reveal"><div class="icon" aria-hidden="true">&#128181;</div><h3>Payroll</h3><p>Salary, overtime, deductions and salary slips calculated monthly.</p></div><div class="card reveal"><div class="icon" aria-hidden="true">&#128241;</div><h3>Employee Mobile App</h3><p>Employees punch, apply leave and see salary slips from their phone.</p></div><div class="card reveal"><div class="icon" aria-hidden="true">&#128101;</div><h3>Employee Records</h3><p>Employee details and documents kept safely in one place.</p></div><div class="card reveal"><div class="icon" aria-hidden="true">&#128202;</div><h3>Reports</h3><p>Attendance, payroll and pending-approval reports for management.</p></div></div></div></section><section class=""><div class="wrap"><div class="sec-head"><span class="kicker">Plans</span><h2>SS HRMS plans</h2></div><div class="grid"><div class="card reveal"><div class="icon" aria-hidden="true">&#11088;</div><h3>Basic &mdash; &#8377;199/employee/year</h3><p>Attendance, leave and employee records. GST extra.</p></div><div class="card reveal"><div class="icon" aria-hidden="true">&#128142;</div><h3>Premium &mdash; &#8377;349/employee/year</h3><p>Attendance, leave, payroll and salary slips. GST extra.</p></div><div class="card reveal"><div class="icon" aria-hidden="true">&#127970;</div><h3>Enterprise &mdash; &#8377;549/employee/year</h3><p>Multi-location, employee app, reports and priority support. GST extra.</p></div></div><p style="margin-top:18px">Final price depends on employee count and locations &mdash; you get a clear quote on enquiry, no hidden charges.</p></div></section>
-<section style="padding-top:0"><div class="wrap"><div class="cta-band">
+<section class=""><div class="wrap"><div class="sec-head"><span class="kicker">SS HRMS</span><h2>Attendance, leave and payroll in one place</h2></div><div class="grid"><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Daily Attendance</h3><p>Device, mobile and GPS punch with location-wise rules.</p><ul class="ticks"><li>Device &amp; mobile punch</li><li>GPS punch for field staff</li><li>Late / early rules</li></ul></div><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c4-1 5-4 5-8V5h6v7c0 4 1 7 5 8"/><path d="M9 5h6"/></svg></div><h3>Leave Management</h3><p>Leave application, balance and approval without paper.</p><ul class="ticks"><li>Apply from mobile app</li><li>Balance &amp; approval</li><li>No paper register</li></ul></div><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="11" rx="2"/><circle cx="12" cy="12.5" r="2.6"/><path d="M6 10.5h.01M18 14.5h.01"/></svg></div><h3>Payroll</h3><p>Salary, overtime, deductions and salary slips calculated monthly.</p><ul class="ticks"><li>Salary &amp; overtime working</li><li>Deductions handled</li><li>Salary slip every month</li></ul></div><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><h3>Employee Mobile App</h3><p>Employees punch, apply leave and see salary slips from their phone.</p><ul class="ticks"><li>Punch from phone</li><li>Leave &amp; salary slip</li><li>Simple for every employee</li></ul></div><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M16 5.2a3.5 3.5 0 0 1 0 5.9M17.5 14.8c2 .7 3.5 2.5 3.5 5.2"/></svg></div><h3>Employee Records</h3><p>Employee details and documents kept safely in one place.</p><ul class="ticks"><li>Details in one place</li><li>Documents kept safely</li><li>Location-wise list</li></ul></div><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></div><h3>Reports</h3><p>Attendance, payroll and pending-approval reports for management.</p><ul class="ticks"><li>Stock &amp; outstanding reports</li><li>GST &amp; day-book reports</li><li>Excel download</li></ul></div></div></div></section><section class=""><div class="wrap"><div class="sec-head"><span class="kicker">Plans</span><h2>SS HRMS plans</h2></div><div class="grid"><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></div><h3>Basic &mdash; &#8377;199/employee/year</h3><p>Attendance, leave and employee records. GST extra.</p></div><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10l3 5-8 11L4 9z"/><path d="M4 9h16M12 20L9 9l3-5 3 5z"/></svg></div><h3>Premium &mdash; &#8377;349/employee/year</h3><p>Attendance, leave, payroll and salary slips. GST extra.</p></div><div class="card reveal"><div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16M16 9h3a1 1 0 0 1 1 1v11M3 21h18"/><path d="M8.5 7h.01M12 7h.01M8.5 11h.01M12 11h.01M8.5 15h.01M12 15h.01"/></svg></div><h3>Enterprise &mdash; &#8377;549/employee/year</h3><p>Multi-location, employee app, reports and priority support. GST extra.</p></div></div><p style="margin-top:18px">Final price depends on employee count and locations &mdash; you get a clear quote on enquiry, no hidden charges.</p></div></section>
+<section><div class="wrap"><div class="sec-head"><span class="kicker">See the System</span><h2>Your whole team, one screen</h2></div>
+<div class="doc-grid" style="align-items:center">
+<div class="mock"><h3>SS HRMS Dashboard</h3><p class="sub">Attendance, leave and payroll — location-wise, updated daily.</p>
+<div class="mock-kpis"><div class="mock-kpi"><b>Present</b><span>today, all locations</span></div><div class="mock-kpi"><b>On Leave</b><span>approved &amp; pending</span></div><div class="mock-kpi"><b>Payroll</b><span>ready every month</span></div></div>
+<div class="mock-row"><span>Daily attendance (device / mobile / GPS)</span><span class="pill g">Live</span></div>
+<div class="mock-row"><span>Leave applications waiting for approval</span><span class="pill y">Approve</span></div>
+<div class="mock-row"><span>Salary slips for this month</span><span class="pill b">Employee app</span></div>
+<div class="mock-row"><span>Attendance &amp; payroll reports</span><span class="pill g">Excel</span></div></div>
+<div><h3 style="margin-top:0">Made from real attendance work</h3>
+<p style="color:var(--muted)">SS HRMS is built from real multi-location attendance and payroll work — device punch, mobile punch, leave rules, overtime and salary slips, the way Indian businesses actually run.</p>
+<ul class="ticks">
+<li>Employees punch and apply leave from their phone</li>
+<li>Managers approve attendance and leave for their location</li>
+<li>Payroll and salary slips calculated every month</li>
+<li>Reports for management, whenever needed</li>
+<li>Plans from ₹199 per employee/year, GST extra</li></ul>
+<p style="margin-top:16px"><a class="btn btn-gold" href="https://wa.me/919717877520?text=I%20am%20interested%20in%20SS%20HRMS.%20Please%20share%20details.">Enquire on WhatsApp</a></p></div>
+</div></div></section><section style="padding-top:0"><div class="wrap"><div class="cta-band">
 <h2>Talk to Singh &amp; Singh Associates</h2>
 <p>Accounting, software, website or app &mdash; one team, fully online, anywhere in India.</p>
 <div class="hero-cta"><a class="btn btn-gold" href="https://wa.me/919717877520">Chat on WhatsApp</a>
@@ -404,8 +472,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 <li>Delhi Office: 132 Fatehpur Beri, Chattarpur, New Delhi &ndash; 110074</li>
 <li><a href="mailto:singhssassociates@gmail.com">singhssassociates@gmail.com</a></li>
 <li><a href="tel:+919717877520">+91 97178 77520</a></li></ul></div>
-</div><div class="foot-bottom">&copy; Singh &amp; Singh Associates &middot; Service Area: All India</div></footer>
-<a class="wa-float" href="https://wa.me/919717877520" aria-label="Chat on WhatsApp"><span aria-hidden="true">&#128172;</span></a>
+</div><div class="foot-bottom">&copy; Singh &amp; Singh Associates &middot; Service Area: All India</div></div></footer>
+<a class="wa-float" href="https://wa.me/919717877520" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4.2 28l6.6-1.7c1.6.9 3.4 1.3 5.2 1.3 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.7c-1.7 0-3.3-.5-4.7-1.3l-.3-.2-3.5.9 1-3.4-.2-.3a9.7 9.7 0 0 1-1.5-5.2C6.8 9.8 10.9 5.7 16 5.7s9.2 4.1 9.2 9.2-4.1 9.8-9.2 9.8zm5-6.9c-.3-.1-1.6-.8-1.9-.9-.3-.1-.5-.1-.7.1l-.9 1.1c-.2.2-.3.2-.6.1a7.6 7.6 0 0 1-3.7-3.2c-.3-.5.3-.5.8-1.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.3 5.2 4.6.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.6-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.3z"/></svg></a>
 <script>
 document.documentElement.classList.add('js');
 (function(){
